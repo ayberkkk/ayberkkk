@@ -79,9 +79,9 @@ I enjoy turning complex ideas into simple, intuitive and performant digital expe
 
 I'm open to collaborating on interesting projects and building meaningful digital products.
 
-- **Portfolio:** [ayberkk-tigli.vercel.app](https://ayberkk-tigli.vercel.app/)
+- **Portfolio:** [ayberktigli.com](https://ayberktigli.com)
 - **LinkedIn:** [linkedin.com/in/ayberk-tigli](https://www.linkedin.com/in/ayberk-tigli/)
-- **Email:** [ayberktiglii@gmail.com](mailto:ayberktiglii@gmail.com)
+- **Email:** [ayberktiglii@gmail.com](mailto:contact@ayberktigli.com)
 
 ---
 
